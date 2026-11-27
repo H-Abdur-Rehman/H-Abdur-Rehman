@@ -3,7 +3,7 @@
 
 # 👋 Hi, I'm Hafiz Muhammad Abdur Rehman
 
-### 💻 Software Engineering Student | Full Stack Developer | Java & Spring Boot Enthusiast
+### 💻 Software Engineer | Full Stack Developer | Java & Spring Boot Enthusiast
 
 <p>
 <a href="https://portfolio-website-mu-rust.vercel.app/">
@@ -24,7 +24,7 @@
 
 # 🚀 About Me
 
-🎓 Software Engineering Student
+🎓 Software Engineer
 
 💻 Passionate about Full Stack Development
 
